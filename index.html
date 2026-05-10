@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aya Ahmed | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="overflow-x-hidden">
+ 
+    <!-- Navbar -->
+    <nav
+        class="fixed top-0 w-full z-50 glass py-5 px-6 md:px-20 flex justify-between items-center border-b border-white/5">
+        <div class="text-xl font-bold neon-text tracking-tighter">AYA.DEV</div>
+
+     <div class="hidden md:flex items-center space-x-12">
+    <div class="flex space-x-10 uppercase">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a> <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a> <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </div>
+   
+            <button id="darkModeToggle" class="mode-toggle">
+                <i id="themeIcon" class="fas fa-moon"></i> </button>
+
+            <button id="langToggle" class="mode-toggle text-[10px] font-bold">
+                AR
+            </button>
+
+            <a href="#contact" class="nav-contact-btn">
+                Contact Me
+            </a>
+        </div>
+         </div>
+    </nav>
+    <!-- home -->
+    <section id="home" class="min-h-screen flex items-center px-6 md:px-20 pt-32 pb-10">
+        <div class="max-w-[1500px] mx-auto grid lg:grid-cols-2 gap-20 lg:gap-52 items-center w-full">
+
+            <div class="order-2 lg:order-1">
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/20 text-cyan-400 text-[10px] font-bold tracking-widest uppercase mb-6">
+                    <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                    Available for Opportunities
+                </div>
+                <p class="neon-text font-mono mb-2 tracking-widest uppercase text-xs italic">&lt; Hello World! I'm /&gt;
+                </p>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-4 leading-none">
+                    <span class="text-cyan-400"> Aya Shafiq.</span>
+                </h1>
+                <p class="text-lg text-gray-400 max-w-xl mb-10 leading-relaxed">
+                    Transforming complex UI/UX designs into pixel-perfect interfaces with clean, scalable code using
+                    <span class="text-white font-semibold">React.js</span> & <span
+                        class="text-white font-semibold">Next.js</span>.
+                </p>
+
+             <div class="flex flex-wrap gap-4 items-center">
+   <a href="#home"
+      class="group px-10 py-4 text-white hover:text-cyan-400 transition-all font-bold text-xs uppercase tracking-widest border border-white/20 rounded-full inline-flex items-center gap-2 hover:border-cyan-400/50">
+    My Portfolio
+</a>
+
+   <a href="./cv.pdf" target="_blank" download="Aya_Shafiq_CV.pdf"
+       class="bg-cyan-400 hover:bg-cyan-500 text-[#030712] px-10 py-4 rounded-full font-bold text-xs uppercase tracking-widest transition-all shadow-[0_0_15px_rgba(34,211,238,0.4)] hover:shadow-[0_0_25px_rgba(34,211,238,0.6)]">
+
+    <span>Download CV </span>
+    <i class="fa-solid fa-download group-hover:animate-bounce"></i>
+</a>
+</div>
+
+                <div class="mt-10 flex gap-6 text-gray-500">
+                    <a href="#" class="hover:text-cyan-400 transition text-xl"><i class="fab fa-github"></i></a>
+                    <a href="#" class="hover:text-cyan-400 transition text-xl"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-cyan-400 transition text-xl"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="order-1 lg:order-2 relative flex justify-center items-center h-[450px] md:h-[550px]">
+                <div class="absolute w-[300px] h-[300px] bg-cyan-500/10 rounded-full blur-[80px]"></div>
+                <div
+                    class="absolute w-[280px] h-[280px] md:w-[380px] md:h-[380px] rounded-full border border-dashed border-cyan-400/20 animate-[spin_30s_linear_infinite]">
+                    <div
+                        class="absolute top-0 left-1/2 -translate-x-1/2 w-3 h-3 bg-cyan-400 rounded-full shadow-[0_0_15px_#22d3ee]">
+                    </div>
+                </div>
+                <div
+                    class="relative w-56 h-56 md:w-72 md:h-72 rounded-full border-2 border-cyan-400/30 p-3 shadow-[0_0_50px_rgba(34,211,238,0.1)] z-10">
+                    <div class="w-full h-full rounded-full overflow-hidden border-4 border-[#030712] glass">
+                        <img src="./b4f4918b027ac2801e051ef9f44b44c9.png" alt="Aya Shafiq"
+                            class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700">
+                    </div>
+                </div>
+
+                <div
+                    class="absolute top-10 right-4 md:right-10 glass px-4 py-2 rounded-xl shadow-2xl animate-float z-20 flex items-center gap-2 border border-white/10">
+                    <i class="fa-brands fa-react text-cyan-400 text-sm"></i>
+                    <span class="text-[9px] font-bold text-white uppercase tracking-wider">React</span>
+                </div>
+                <div class="absolute top-1/2 -left-2 md:-left-8 glass px-4 py-2 rounded-xl shadow-2xl animate-float z-20 flex items-center gap-2 border border-white/10"
+                    style="animation-delay: 1.5s;">
+                    <i class="fa-brands fa-js text-yellow-400 text-sm"></i>
+                    <span class="text-[9px] font-bold text-white uppercase tracking-wider">JavaScript</span>
+                </div>
+                <div class="absolute bottom-12 right-0 md:right-8 glass px-4 py-2 rounded-xl shadow-2xl animate-float z-20 flex items-center gap-2 border border-white/10"
+                    style="animation-delay: 1s;">
+                    <i class="fa-solid fa-leaf text-green-400 text-sm"></i>
+                    <span class="text-[9px] font-bold text-white uppercase tracking-wider">MongoDB</span>
+                </div>
+                <div class="absolute bottom-4 left-10 glass px-4 py-2 rounded-xl shadow-2xl animate-float z-20 flex items-center gap-2 border border-white/10"
+                    style="animation-delay: 2s;">
+                    <i class="fa-solid fa-code text-cyan-400 text-sm"></i>
+                    <span class="text-[9px] font-bold text-white uppercase tracking-wider">Frontend</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- about -->
+    <section id="about" class="py-24 px-6 md:px-20 relative">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-white mb-16 flex items-center uppercase tracking-[0.2em] text-sm">
+                <span class="w-10 h-[1px] bg-cyan-400 mr-4"></span> About 
+            </h2>
+            <div class="glass p-10 md:p-16 rounded-[40px] border border-white/5 relative overflow-hidden">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl md:text-4xl font-bold text-white mb-6 leading-tight">
+                            Bridging the gap between <span class="neon-text italic">Design</span> & <span
+                                class="text-white">Code</span>.
+                        </h3>
+                        <p class="text-gray-300 leading-relaxed mb-6 text-lg">
+                            I specialize in crafting high-performance, pixel-perfect interfaces using <span
+                                class="text-cyan-400 font-semibold">React.js & Next.js</span>.
+                            My approach focuses on turning complex UI/UX visions into clean, functional, and scalable
+                            reality.
+                        </p>
+                        <div class="flex gap-8">
+                            <div class="flex flex-col"><span
+                                    class="text-2xl font-bold text-white italic">100%</span><span
+                                    class="text-[9px] uppercase tracking-widest text-cyan-400">Precision</span></div>
+                            <div class="flex flex-col"><span
+                                    class="text-2xl font-bold text-white italic">Fast</span><span
+                                    class="text-[9px] uppercase tracking-widest text-cyan-400">Performance</span></div>
+                            <div class="flex flex-col"><span
+                                    class="text-2xl font-bold text-white italic">Clean</span><span
+                                    class="text-[9px] uppercase tracking-widest text-cyan-400">Architecture</span></div>
+                        </div>
+                    </div>
+                    <div class="hidden md:block relative group">
+                        <div
+                            class="absolute inset-0 bg-cyan-500/10 blur-[50px] rounded-full group-hover:bg-cyan-500/20 transition-all duration-700">
+                        </div>
+                        <div
+                            class="relative aspect-video rounded-3xl overflow-hidden border border-white/10 shadow-2xl transition-transform duration-500 group-hover:scale-[1.02]">
+                            <img src="./ChatGPT Image Mar 15, 2026, 02_27_52 PM.png" alt="Showcase"
+                                class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-700">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Services -->
+<section id="services" class="py-24 px-6 md:px-20 bg-[#050b18]/40">
+    <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-white mb-16 flex items-center uppercase tracking-[0.2em] text-sm">
+            <span class="w-10 h-[1px] bg-cyan-400 mr-4"></span> My Services
+        </h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="glass p-8 rounded-3xl card-hover border-t-2 border-cyan-400/30">
+                <i class="fa-solid fa-layer-group text-cyan-400 text-3xl mb-6"></i>
+                <h4 class="text-xl font-bold text-white mb-3 tracking-tight">Frontend Development</h4>
+                <p class="text-sm leading-relaxed text-gray-400">Crafting responsive, high-performance interfaces using React and Tailwind CSS.</p>
+            </div>
+            <div class="glass p-8 rounded-3xl card-hover border-t-2 border-cyan-400/30">
+                <i class="fa-solid fa-mobile-screen text-cyan-400 text-3xl mb-6"></i>
+                <h4 class="text-xl font-bold text-white mb-3 tracking-tight">Responsive Design</h4>
+                <p class="text-sm leading-relaxed text-gray-400">Ensuring your web applications look perfect on all screen sizes and devices.</p>
+            </div>
+            <div class="glass p-8 rounded-3xl card-hover border-t-2 border-cyan-400/30">
+                <i class="fa-solid fa-gears text-cyan-400 text-3xl mb-6"></i>
+                <h4 class="text-xl font-bold text-white mb-3 tracking-tight">API Integration</h4>
+                <p class="text-sm leading-relaxed text-gray-400">Connecting frontends with complex backend systems and third-party APIs.</p>
+            </div>
+        </div>
+    </div>
+</br>
+    <div class="max-w-6xl mx-auto">
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="glass p-8 rounded-3xl card-hover border-t-2 border-cyan-400/30">
+                <i class="fa-solid fa-layer-group text-cyan-400 text-3xl mb-6"></i>
+                <h4 class="text-xl font-bold text-white mb-3 tracking-tight">UI to Code Conversion</h4>
+                <p class="text-sm leading-relaxed text-gray-400">Converting UI/UX designs (Figma, Adobe XD) into pixel-perfect, responsive, and fully functional web interfaces.</p>
+            </div>
+            <div class="glass p-8 rounded-3xl card-hover border-t-2 border-cyan-400/30">
+                <i class="fa-solid fa-mobile-screen text-cyan-400 text-3xl mb-6"></i>
+                <h4 class="text-xl font-bold text-white mb-3 tracking-tight">E-commerce Solutions</h4>
+                <p class="text-sm leading-relaxed text-gray-400">Developing clean, fast, and scalable e-commerce front-end interfaces focused on performance and user experience.</p>
+            </div>
+            <div class="glass p-8 rounded-3xl card-hover border-t-2 border-cyan-400/30">
+                <i class="fa-solid fa-gears text-cyan-400 text-3xl mb-6"></i>
+                <h4 class="text-xl font-bold text-white mb-3 tracking-tight">Performance Optimization</h4>
+                <p class="text-sm leading-relaxed text-gray-400">Improving website speed, rendering performance, and overall user experience through optimization best practices.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+ <!-- skills -->
+    <section id="skills" class="py-24 px-6 md:px-20">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-white mb-16 flex items-center uppercase tracking-[0.2em] text-sm">
+                <span class="w-10 h-[1px] bg-cyan-400 mr-4"></span> Technical Skills
+            </h2>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
+                <div class="glass p-8 rounded-2xl flex flex-col items-center justify-center card-hover group">
+                    <i
+                        class="fa-brands fa-react text-4xl mb-4 group-hover:text-cyan-400 transition-colors duration-300"></i>
+                    <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-white">React.js</span>
+                </div>
+                <div class="glass p-8 rounded-2xl flex flex-col items-center justify-center card-hover group">
+                    <i
+                        class="fa-brands fa-js text-4xl mb-4 group-hover:text-yellow-400 transition-colors duration-300"></i>
+                    <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-white">JavaScript</span>
+                </div>
+                <div class="glass p-8 rounded-2xl flex flex-col items-center justify-center card-hover group">
+                    <i
+                        class="fa-solid fa-code text-4xl mb-4 group-hover:text-blue-500 transition-colors duration-300"></i>
+                    <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-white">TypeScript</span>
+                </div>
+                <div class="glass p-8 rounded-2xl flex flex-col items-center justify-center card-hover group">
+                    <i
+                        class="fa-solid fa-wind text-4xl mb-4 group-hover:text-cyan-300 transition-colors duration-300"></i>
+                    <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-white">Tailwind</span>
+                </div>
+                <div class="glass p-8 rounded-2xl flex flex-col items-center justify-center card-hover group">
+                    <i
+                        class="fa-brands fa-html5 text-4xl mb-4 group-hover:text-orange-500 transition-colors duration-300"></i>
+                    <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-white">HTML/CSS</span>
+                </div>
+                <div class="glass p-8 rounded-2xl flex flex-col items-center justify-center card-hover group">
+                    <i
+                        class="fa-brands fa-sass text-4xl mb-4 group-hover:text-pink-400 transition-colors duration-300"></i>
+                    <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-white">SASS/SCSS</span>
+                </div>
+                <div class="glass p-8 rounded-2xl flex flex-col items-center justify-center card-hover group">
+                    <i
+                        class="fa-solid fa-leaf text-4xl mb-4 group-hover:text-green-500 transition-colors duration-300"></i>
+                    <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-white">MongoDB</span>
+                </div>
+                <div class="glass p-8 rounded-2xl flex flex-col items-center justify-center card-hover group">
+                    <i
+                        class="fa-brands fa-node-js text-4xl mb-4 group-hover:text-green-600 transition-colors duration-300"></i>
+                    <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-white">Node.js</span>
+                </div>
+                <div class="glass p-8 rounded-2xl flex flex-col items-center justify-center card-hover group">
+                    <i
+                        class="fa-solid fa-mobile-screen-button text-4xl mb-4 group-hover:text-purple-400 transition-colors duration-300"></i>
+                    <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-white">Responsive</span>
+                </div>
+                <div class="glass p-8 rounded-2xl flex flex-col items-center justify-center card-hover group">
+                    <i
+                        class="fa-brands fa-github text-4xl mb-4 group-hover:text-gray-400 transition-colors duration-300"></i>
+                    <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-white">Git & GitHub</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!-- projects -->
+    <section id="projects" class="py-24 px-6 md:px-20 bg-[#050b18]/30">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-white mb-16 flex items-center uppercase tracking-[0.2em] text-sm">
+                <span class="w-10 h-[1px] bg-cyan-400 mr-4"></span> My Projects
+            </h2>
+            <div class="grid md:grid-cols-2 gap-10">
+
+                <div class="glass group rounded-3xl overflow-hidden card-hover border border-gray-800">
+                    <div class="relative h-64 bg-[#0a1120] overflow-hidden flex items-center justify-center">
+                        <i
+                            class="fa-solid fa-chart-pie text-7xl text-white/5 group-hover:scale-110 transition-transform duration-500"></i>
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#030712] to-transparent opacity-80"></div>
+                        <div class="absolute bottom-6 left-6">
+                            <span class="text-cyan-400 font-mono text-[10px] tracking-widest uppercase">Admin
+                                Panel</span>
+                            <h3 class="text-2xl font-bold text-white mt-1">Modern Dashboard</h3>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">High-performance dashboard focused on data
+                            visualization using React.</p>
+                        <div class="flex gap-5">
+                            <a href="#"
+                                class="text-white hover:text-cyan-400 transition font-bold uppercase text-[10px] tracking-widest"><i
+                                    class="fab fa-github"></i> Code</a>
+                            <a href="#"
+                                class="text-white hover:text-cyan-400 transition font-bold uppercase text-[10px] tracking-widest"><i
+                                    class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass group rounded-3xl overflow-hidden card-hover border border-gray-800">
+                    <div class="relative h-64 bg-[#0a1120] overflow-hidden flex items-center justify-center">
+                        <i
+                            class="fa-solid fa-shopping-bag text-7xl text-white/5 group-hover:scale-110 transition-transform duration-500"></i>
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#030712] to-transparent opacity-80"></div>
+                        <div class="absolute bottom-6 left-6">
+                            <span
+                                class="text-cyan-400 font-mono text-[10px] tracking-widest uppercase">E-Commerce</span>
+                            <h3 class="text-2xl font-bold text-white mt-1">Next.js Store</h3>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">Full-stack commerce app with SSR and
+                            MongoDB integration.</p>
+                        <div class="flex gap-5">
+                            <a href="#"
+                                class="text-white hover:text-cyan-400 transition font-bold uppercase text-[10px] tracking-widest"><i
+                                    class="fab fa-github"></i> Code</a>
+                            <a href="#"
+                                class="text-white hover:text-cyan-400 transition font-bold uppercase text-[10px] tracking-widest"><i
+                                    class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass group rounded-3xl overflow-hidden card-hover border border-gray-800">
+                    <div class="relative h-48 bg-[#0a1120] flex items-center justify-center">
+                        <i
+                            class="fa-solid fa-ship text-5xl text-white/10 group-hover:scale-110 transition-transform"></i>
+                    </div>
+                    <div class="p-8">
+                        <span class="text-cyan-400 font-mono text-[10px] tracking-widest uppercase">Logistics</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Trade & Shipping Platform</h3>
+                        <p class="text-gray-400 text-xs mt-4 mb-6">Multi-user logistics system for global trade
+                            management, built with a team of 6.</p>
+                        <div class="flex gap-5">
+                            <a href="#" class="text-white hover:text-cyan-400 font-bold uppercase text-[9px]"><i
+                                    class="fab fa-github"></i> Code</a>
+                            <a href="#" class="text-white hover:text-cyan-400 font-bold uppercase text-[9px]"><i
+                                    class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass group rounded-3xl overflow-hidden card-hover border border-gray-800">
+                    <div class="relative h-48 bg-[#0a1120] flex items-center justify-center">
+                        <i
+                            class="fa-solid fa-chart-pie text-5xl text-white/10 group-hover:scale-110 transition-transform"></i>
+                    </div>
+                    <div class="p-8">
+                        <span class="text-cyan-400 font-mono text-[10px] tracking-widest uppercase">Admin Panel</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Enterprise Analytics</h3>
+                        <p class="text-gray-400 text-xs mt-4 mb-6">Real-time data visualization dashboard for business
+                            monitoring and user management.</p>
+                        <div class="flex gap-5">
+                            <a href="#" class="text-white hover:text-cyan-400 font-bold uppercase text-[9px]"><i
+                                    class="fab fa-github"></i> Code</a>
+                            <a href="#" class="text-white hover:text-cyan-400 font-bold uppercase text-[9px]"><i
+                                    class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    </section>
+
+<!--Testimonials  -->
+<section id="testimonials" class="py-24 px-6 md:px-20">
+    <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-white mb-16 flex items-center uppercase tracking-[0.2em] text-sm">
+            <span class="w-10 h-[1px] bg-cyan-400 mr-4"></span> Testimonials
+        </h2>
+        <div class="glass p-10 rounded-[30px] border border-white/5 relative group card-hover">
+    <i class="fa-solid fa-quote-left text-cyan-400/20 text-5xl absolute top-8 right-10"></i>
+    <p class="text-gray-300 italic mb-8 relative z-10">
+        "Aya is a dedicated developer who transformed our complex Figma designs into a functional React application with zero compromises on quality."
+    </p>
+    <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-full bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center text-cyan-400 font-bold">JD</div>
+        <div>
+            <h4 class="text-white font-bold text-sm">John Doe</h4>
+            <p class="text-[10px] text-gray-500 uppercase tracking-widest">Project Manager</p>
+        </div>
+    </div>
+</div>
+            <div class="glass p-10 rounded-[30px] border border-white/5 relative group card-hover">
+    <i class="fa-solid fa-quote-left text-cyan-400/20 text-5xl absolute top-8 right-10"></i>
+    <p class="text-gray-300 italic mb-8 relative z-10">
+        "Aya's expertise in React and Next.js was crucial during the Digital Pioneers program. She builds scalable architectures with impressive speed." [cite: 1, 11]
+    </p>
+    <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-full bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center text-cyan-400 font-bold">AS</div>
+        <div>
+            <h4 class="text-white font-bold text-sm">Ahmed Salem</h4>
+            <p class="text-[10px] text-gray-500 uppercase tracking-widest">Tech Lead @ Digilians [cite: 11]</p>
+        </div>
+    </div>
+</div>
+
+<div class="glass p-10 rounded-[30px] border border-white/5 relative group card-hover">
+    <i class="fa-solid fa-quote-left text-cyan-400/20 text-5xl absolute top-8 right-10"></i>
+    <p class="text-gray-300 italic mb-8 relative z-10">
+        "Impressive ability to manage both frontend logic and MongoDB backend integration. A dedicated developer with a strong foundation." [cite: 1, 15]
+    </p>
+    <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-full bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center text-cyan-400 font-bold">ME</div>
+        <div>
+            <h4 class="text-white font-bold text-sm">Mostafa Emad</h4>
+            <p class="text-[10px] text-gray-500 uppercase tracking-widest">Senior Developer [cite: 1]</p>
+        </div>
+    </div>
+</div>
+            </div>
+    </div>
+</section>
+
+    <!-- certificates -->
+    <section id="certificates" class="py-24 px-6 md:px-20 bg-[#050b18]/50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-white mb-16 flex items-center uppercase tracking-[0.2em] text-sm">
+                <span class="w-10 h-[1px] bg-cyan-400 mr-4"></span>My certificates
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass p-8 rounded-3xl card-hover border-l-4 border-cyan-400">
+                    <i class="fa-solid fa-laptop-code text-cyan-400 text-3xl mb-6"></i>
+                    <h4 class="text-xl font-bold text-white mb-3 tracking-tight">NTI Alumna</h4>
+                    <p class="text-sm leading-relaxed text-gray-400">Intensive Frontend development track focusing on
+                        Advanced JavaScript & Modern UI frameworks.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl card-hover border-l-4 border-gray-600">
+                    <i class="fa-solid fa-code text-cyan-400 text-3xl mb-6"></i>
+                    <h4 class="text-xl font-bold text-white mb-3 tracking-tight">Digital Pioneers</h4>
+                    <p class="text-sm leading-relaxed text-gray-400">Full-stack immersive training in Next.js, Node.js,
+                        and MongoDB.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl card-hover border-l-4 border-gray-600">
+                    <i class="fa-solid fa-award text-cyan-400 text-3xl mb-6"></i>
+                    <h4 class="text-xl font-bold text-white mb-3 tracking-tight">Meta Certified</h4>
+                    <p class="text-sm leading-relaxed text-gray-400">Professional React certification covering Component
+                        Architecture and State Management.</p>
+                </div>
+            </div>
+        </div>
+
+
+
+    </section>
+
+    
+    <!-- contact -->
+    <section id="contact" class="py-32 px-6 relative overflow-hidden">
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-cyan-500/5 rounded-full blur-[120px] -z-10">
+        </div>
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-6xl font-extrabold text-white mb-6 uppercase tracking-tighter italic">
+                Get In <span class="neon-text">Touch</span>
+            </h2>
+            <div class="glass p-10 md:p-16 rounded-[40px] border border-white/5 relative group">
+                <h3 class="text-2xl md:text-3xl font-bold text-white mb-8">Have a project in mind?</h3>
+                <a href="mailto:ayaahmedshafik@gmail.com"
+                    class="btn-neon px-12 py-5 rounded-full font-bold uppercase tracking-widest text-[11px] inline-flex items-center gap-3">
+                    <i class="fa-solid fa-envelope-open-text text-lg"></i>
+                    Email Me Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+<!-- footer -->
+    <footer class="py-12 text-center border-t border-white/5 bg-[#030712]">
+        <div class="mb-6 text-sm font-bold neon-text tracking-[0.3em]">AYA.DEV</div>
+        <p class="text-[10px] uppercase tracking-[0.5em] text-gray-600 font-bold mb-2">
+            Designed & Built by Aya Shafiq
+        </p>
+        <p class="text-[9px] text-gray-700 uppercase tracking-widest">© 2026 All Rights Reserved</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

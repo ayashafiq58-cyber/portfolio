@@ -1,0 +1,197 @@
+
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background-color: #030712; 
+            color: #9ca3af; 
+            scroll-behavior: smooth; 
+        }
+
+        .glass { 
+            background: rgba(17, 24, 39, 0.7); 
+            backdrop-filter: blur(10px); 
+            border: 1px solid rgba(255, 255, 255, 0.05); 
+        }
+
+        .neon-text { 
+            color: #22d3ee; 
+            text-shadow: 0 0 10px rgba(34, 211, 238, 0.3); 
+        }
+
+        .btn-neon { 
+            border: 1px solid #22d3ee; 
+            color: #22d3ee; 
+            transition: all 0.3s ease; 
+            
+        }
+
+        /* التنسيق عند التحويل للعربية */
+body.rtl {
+    direction: rtl;
+    font-family: 'Tajawal', sans-serif; /* يفضل إضافة خط عربي أنيق */
+}
+
+/* لضمان أن العناصر لا تتداخل عند قلب الاتجاه */
+body.rtl .md:flex-row-reverse {
+    flex-direction: row-reverse;
+}
+
+        /* الألوان الأساسية للوضع الفاتح */
+body.light-mode {
+    background-color: #f3f4f6; /* رمادي فاتح جداً */
+    color: #1f2937; /* نص غامق */
+}
+
+body.light-mode .glass {
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+body.light-mode .nav-link {
+    color: #4b5563;
+}
+
+body.light-mode .nav-link:hover {
+    color: #030712;
+}
+
+body.light-mode h1, body.light-mode h2, body.light-mode h3, body.light-mode .text-white {
+    color: #030712 !important;
+}
+
+body.light-mode .text-gray-400, body.light-mode .text-gray-300 {
+    color: #4b5563;
+}
+
+/* تعديل الزرار في اللايت مود */
+body.light-mode .nav-contact-btn {
+    border: 1px solid #22d3ee;
+    color: #030712;
+}
+    
+    /* تأثير الزرار في الناف بار */
+.nav-contact-btn {
+    border: 1px solid rgba(34, 211, 238, 0.4); /* حدود سماوي خفيف */
+    background: rgba(34, 211, 238, 0.03);
+    color: #fff;
+    padding: 10px 30px;
+    border-radius: 9999px;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.nav-contact-btn:hover {
+    background: #22d3ee;
+    color: #030712;
+    box-shadow: 0 0 20px rgba(34, 211, 238, 0.4);
+    border-color: #22d3ee;
+}
+
+/* ستايل الروابط العادية */
+.nav-link {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #9ca3af;
+    transition: color 0.3s ease;
+}
+
+/* nav */
+.nav-link:hover {
+    color: #22d3eeff;
+}
+
+        .btn-contact-bb {
+    background: rgba(34, 211, 238, 0.05); /* لون خفيف جداً */
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(34, 211, 238, 0.3);
+    color: #fff;
+    padding: 12px 35px;
+    border-radius: 9999px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-contact-bb:hover {
+    background: rgba(34, 211, 238, 0.2);
+    border-color: #22d3ee;
+    box-shadow: 0 0 25px rgba(34, 211, 238, 0.3);
+    transform: scale(1.05);
+}
+
+/* تأثير اللمعة اللي بتمر على الزرار */
+.btn-contact-bb::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(34, 211, 238, 0.2),
+        transparent
+    );
+    transition: all 0.6s ease;
+}
+
+.btn-contact-bb:hover::before {
+    left: 100%;
+}
+
+        .btn-neon:hover { 
+            background: rgba(34, 211, 238, 0.1); 
+            box-shadow: 0 0 20px rgba(34, 211, 238, 0.2); 
+            transform: translateY(-3px); 
+        }
+
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .card-hover:hover { 
+            transform: translateY(-10px); 
+            border-color: #22d3ee; 
+            box-shadow: 0 20px 40px -15px rgba(34, 211, 238, 0.15); 
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) translateX(0); }
+            50% { transform: translateY(-20px) translateX(5px); }
+        }
+        .animate-float { animation: float 5s ease-in-out infinite; }
+
+        ::selection {
+            background-color: #22d3ee;
+            color: #030712;
+        }
+   
+.mode-toggle {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #9ca3af;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.mode-toggle:hover {
+    background: rgba(34, 211, 238, 0.1);
+    color: #22d3ee;
+    border-color: #22d3ee;
+    transform: rotate(30deg); 
+}
+
